@@ -1,0 +1,1 @@
+"""Wildlife hazard detection package."""
